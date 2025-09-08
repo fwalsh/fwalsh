@@ -2,14 +2,13 @@
 
 
 
-🏅 Certifications
-
-
-<img width="148" height="149" alt="image" src="https://github.com/user-attachments/assets/5210821a-70a1-47c5-aaa6-73bd5fd7a340" />
+🏅 Below are some of my recent certifications
 
 
 
-<img width="148" height="149" alt="image" src="https://github.com/user-attachments/assets/920f208f-5de8-4749-b80a-43437bab6109" />
+<a href="https://learn.github.com/certification/GHAS"><img width="202" height="199" alt="GitHub-badge-ghas" src="https://github.com/user-attachments/assets/f51831d6-1254-4890-a29b-4417c8990f38" ></img></a>
+<a href="https://learn.github.com/certification/COPILOT"><img width="205" height="203" alt="GitHub-badge-copilot" src="https://github.com/user-attachments/assets/23308fce-dceb-4d9e-a7ad-14df6398f5f7" ></img></a>
+<a href="https://learn.github.com/certification/ACTIONS"><img width="202" height="199" alt="GitHub-badge-actions" src="https://github.com/user-attachments/assets/753db632-afa4-4cb1-b3db-f3e11ec52e3c" ></img></a>
 
 
 
@@ -20,19 +19,39 @@
        [View Credential](https://learn.microsoft.com/api/credentials/share/en-us/FionaWalshDinan/3AC6DB41223A16EB?sharingId=4E46D1E7BF83A3BC) 
 
 
-      
+   **Microsoft Certified: GitHub Actions** - 
+   
+
+       
 
 
+
+<a href="https://www.linkedin.com/in/fwalsh/"><img width="175" height="75" alt="image" src="https://github.com/user-attachments/assets/a72f64b0-36a6-4020-9588-2e9494927177"></img></a>
 
 
 
   ⚡ Fun fact: I was a yoga teacher for over eight years
 
+
+
+
 <!--
+
+
+
+<img width="148" height="149" alt="image" src="https://github.com/user-attachments/assets/5210821a-70a1-47c5-aaa6-73bd5fd7a340" />
+
+
+<img width="148" height="149" alt="image" src="https://github.com/user-attachments/assets/920f208f-5de8-4749-b80a-43437bab6109" />
+
+
+<img width="165" height="166" alt="image" src="https://github.com/user-attachments/assets/4d759706-ef14-489b-b5c7-8d85930e0214" />
+
 **fwalsh/fwalsh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 
 
+  <a href="https://www.linkedin.com/in/fwalsh/"><img src="RELATIVE_PATH_TO_IMAGE"></img></a>
 
 Here are some ideas to get you started:
 
