@@ -19,14 +19,11 @@
        [View Credential](https://learn.microsoft.com/api/credentials/share/en-us/FionaWalshDinan/3AC6DB41223A16EB?sharingId=4E46D1E7BF83A3BC) 
 
 
-   **Microsoft Certified: GitHub Actions** - 
+   **Microsoft Certified: GitHub Actions** -
    
 
-       
 
-
-
-<a href="https://www.linkedin.com/in/fwalsh/"><img width="175" height="75" alt="image" src="https://github.com/user-attachments/assets/a72f64b0-36a6-4020-9588-2e9494927177"></img></a>
+<a href="https://www.linkedin.com/in/fwalsh/"><img width="212" height="132" alt="linkedin-3d-logo-blue-brickwall" src="https://github.com/user-attachments/assets/f4f8cf97-c351-4561-b13a-d943e5e5539e" ></img></a>
 
 
 
@@ -36,6 +33,9 @@
 
 
 <!--
+
+
+<a href="https://www.linkedin.com/in/fwalsh/"><img width="175" height="75" alt="image" src="https://github.com/user-attachments/assets/a72f64b0-36a6-4020-9588-2e9494927177"></img></a>
 
 
 
