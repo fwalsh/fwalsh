@@ -1,27 +1,18 @@
 ## Hello, I'm Fiona ✨ 
 
-
-
 🏅 Below are some of my recent certifications
 
+<p>
+<a href="https://learn.github.com/certification/GHAS"><img width="202" height="199" alt="GitHub GHAS Certification" src="https://github.com/user-attachments/assets/f51831d6-1254-4890-a29b-4417c8990f38" /></a>&nbsp;
+<a href="https://learn.github.com/certification/COPILOT"><img width="205" height="203" alt="GitHub Copilot Certification" src="https://github.com/user-attachments/assets/23308fce-dceb-4d9e-a7ad-14df6398f5f7" /></a>&nbsp;
+<a href="https://learn.github.com/certification/ACTIONS"><img width="202" height="199" alt="GitHub Actions Certification" src="https://github.com/user-attachments/assets/753db632-afa4-4cb1-b3db-f3e11ec52e3c" /></a>&nbsp;
+<a href="https://learn.github.com/certification/ADMIN"><img width="202" height="199" alt="GitHub Admin Certification" src="https://github.com/user-attachments/assets/2dee8f9d-5d30-4e8e-a772-eae63d77586a" /></a>
+</p>
 
-
-<a href="https://learn.github.com/certification/GHAS"><img width="202" height="199" alt="GitHub-badge-ghas" src="https://github.com/user-attachments/assets/f51831d6-1254-4890-a29b-4417c8990f38" ></img></a>
-<a href="https://learn.github.com/certification/COPILOT"><img width="205" height="203" alt="GitHub-badge-copilot" src="https://github.com/user-attachments/assets/23308fce-dceb-4d9e-a7ad-14df6398f5f7" ></img></a>
-<a href="https://learn.github.com/certification/ACTIONS"><img width="202" height="199" alt="GitHub-badge-actions" src="https://github.com/user-attachments/assets/753db632-afa4-4cb1-b3db-f3e11ec52e3c" ></img></a>
-
-
-
-   **Microsoft Certified: GitHub Advanced Security** - 
-       [View Credential](https://learn.microsoft.com/api/credentials/share/en-us/FionaWalshDinan/C961F5EEE445B4F?sharingId=4E46D1E7BF83A3BC) 
-
-   **Microsoft Certified: GitHub Copilot** - 
-       [View Credential](https://learn.microsoft.com/api/credentials/share/en-us/FionaWalshDinan/3AC6DB41223A16EB?sharingId=4E46D1E7BF83A3BC) 
-
-
-   **Microsoft Certified: GitHub Actions** -
-   
-
+- **Microsoft Certified: GitHub Advanced Security** — [View Credential](https://learn.microsoft.com/api/credentials/share/en-us/FionaWalshDinan/C961F5EEE445B4F?sharingId=4E46D1E7BF83A3BC)
+- **Microsoft Certified: GitHub Copilot** — [View Credential](https://learn.microsoft.com/api/credentials/share/en-us/FionaWalshDinan/3AC6DB41223A16EB?sharingId=4E46D1E7BF83A3BC)
+- **Microsoft Certified: GitHub Actions** — [View Credential](https://learn.microsoft.com/api/credentials/share/en-us/FionaWalshDinan/2B1861ECCC92A007?sharingId=4E46D1E7BF83A3BC)
+- **Microsoft Certified: GitHub Administration** — [View Credential](https://learn.microsoft.com/api/credentials/share/en-us/FionaWalshDinan/E13326EC40B26AA6?sharingId=4E46D1E7BF83A3BC)
 
 <a href="https://www.linkedin.com/in/fwalsh/"><img width="212" height="132" alt="linkedin-3d-logo-blue-brickwall" src="https://github.com/user-attachments/assets/f4f8cf97-c351-4561-b13a-d943e5e5539e" ></img></a>
 
