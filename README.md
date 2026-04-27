@@ -3,11 +3,12 @@
 🏅 Below are some of my recent certifications
 
 <p>
-<a href="https://learn.github.com/certification/GHAS"><img width="202" height="199" alt="GitHub GHAS Certification" src="https://github.com/user-attachments/assets/f51831d6-1254-4890-a29b-4417c8990f38" /></a>&nbsp;
-<a href="https://learn.github.com/certification/COPILOT"><img width="205" height="203" alt="GitHub Copilot Certification" src="https://github.com/user-attachments/assets/23308fce-dceb-4d9e-a7ad-14df6398f5f7" /></a>&nbsp;
-<a href="https://learn.github.com/certification/ACTIONS"><img width="202" height="199" alt="GitHub Actions Certification" src="https://github.com/user-attachments/assets/753db632-afa4-4cb1-b3db-f3e11ec52e3c" /></a>&nbsp;
-<a href="https://learn.github.com/certification/ADMIN"><img width="202" height="199" alt="GitHub Admin Certification" src="https://github.com/user-attachments/assets/2dee8f9d-5d30-4e8e-a772-eae63d77586a" /></a>
+  <a href="https://learn.github.com/certification/GHAS"><img width="130" alt="GitHub GHAS Certification" src="https://github.com/user-attachments/assets/f51831d6-1254-4890-a29b-4417c8990f38" /></a>&nbsp;
+  <a href="https://learn.github.com/certification/COPILOT"><img width="130" alt="GitHub Copilot Certification" src="https://github.com/user-attachments/assets/23308fce-dceb-4d9e-a7ad-14df6398f5f7" /></a>&nbsp;
+  <a href="https://learn.github.com/certification/ACTIONS"><img width="130" alt="GitHub Actions Certification" src="https://github.com/user-attachments/assets/753db632-afa4-4cb1-b3db-f3e11ec52e3c" /></a>&nbsp;
+  <a href="https://learn.github.com/certification/ADMIN"><img width="130" alt="GitHub Admin Certification" src="https://github.com/user-attachments/assets/2dee8f9d-5d30-4e8e-a772-eae63d77586a" /></a>
 </p>
+
 
 - **Microsoft Certified: GitHub Advanced Security** — [View Credential](https://learn.microsoft.com/api/credentials/share/en-us/FionaWalshDinan/C961F5EEE445B4F?sharingId=4E46D1E7BF83A3BC)
 - **Microsoft Certified: GitHub Copilot** — [View Credential](https://learn.microsoft.com/api/credentials/share/en-us/FionaWalshDinan/3AC6DB41223A16EB?sharingId=4E46D1E7BF83A3BC)
